@@ -32,7 +32,7 @@ class KrushanPatel:
 ### 🛠️ Tech stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,aws,linux,git,github,githubactions,pytorch,js,ts,react,nextjs,vscode&perline=9" alt="skills"/></a>
+  <img src="./assets/tech-stack.svg" alt="Python, FastAPI, PostgreSQL, Redis, Docker, AWS, Linux, Git, GitHub, GitHub Actions, PyTorch, JavaScript, TypeScript, React, Next.js, VS Code, LangChain, Hugging Face"/>
 </p>
 
 <p align="center">
